@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Uvindu Seneviratne</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script>(function(r){var t=null;try{t=localStorage.getItem('us-theme')}catch(e){}r.setAttribute('data-theme',t==='light'?'light':'dark')})(document.documentElement);</script>
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/main.css?v=4">
+<style>
+  .nf{min-height:100vh; min-height:100svh; display:grid; place-items:center; padding:40px 0}
+  .nf .wrap{max-width:760px}
+  .nf h1{margin-top:26px; font-size:clamp(3rem,9vw,6.4rem); letter-spacing:-.058em; line-height:.92}
+  .nf h1 .serif{color:var(--accent-2)}
+  .nf p{margin-top:22px; max-width:46ch; color:var(--ink-2); font-size:1.05rem}
+  .nf .console{margin-top:34px}
+  .nf .console-out{height:auto; padding:16px 18px}
+  .nf .ctas{display:flex; flex-wrap:wrap; gap:10px; margin-top:32px}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<main class="nf">
+  <div class="wrap">
+    <div class="task"><span class="task-n">404</span><span class="task-op">lookup</span><span class="task-name">Page</span><span class="task-state" data-state="running">0 rows</span></div>
+    <h1>Row not <span class="serif">found.</span></h1>
+    <p>That page isn't in this dataset. It may have moved, or the link has a typo.</p>
+    <div class="console" role="img" aria-label="A query for this page returned zero rows">
+      <div class="console-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="mono">sql · uvindu@portfolio</span><span class="mono ok"><i class="led" aria-hidden="true"></i>read-only</span></div>
+      <div class="console-out">
+        <div class="ln cmd"><span class="p">uvindu=&gt;</span> <span class="k">SELECT</span> * <span class="k">FROM</span> pages <span class="k">WHERE</span> path = <span class="s" id="path">'/'</span>;</div>
+        <div class="ln meta">(0 rows)</div>
+      </div>
+    </div>
+    <div class="ctas">
+      <a class="btn btn-accent" href="/">Back to the portfolio <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      <a class="btn btn-ghost" href="/#contact">Contact Uvindu</a>
+    </div>
+  </div>
+</main>
+<script>document.getElementById('path').textContent = "'" + location.pathname.replace(/'/g, "''").slice(0, 80) + "'";</script>
+</body>
+</html>
